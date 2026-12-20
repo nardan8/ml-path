@@ -1,10 +1,11 @@
-# Returns a dict with the count of each word. Not case sensitive
 def word_freq(text):
+    """Return a dict of word counts, case-insensitive."""
     text_lower = text.lower()
     res = {}
     for word in text_lower.split():
         word_without_punctuation = "".join(ch for ch in word if ch.isalnum()) 
-        if word_without_punctuation == "": continue       
+        if word_without_punctuation == "": 
+            continue       
         res[word_without_punctuation] = res.get(word_without_punctuation, 0) + 1
 
     return res
