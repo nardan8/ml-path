@@ -6,3 +6,5 @@ def word_freq(text):
         res[word] = res.get(word, 0) + 1
 
     return res
+
+print(word_freq("the cat and The dog"))
