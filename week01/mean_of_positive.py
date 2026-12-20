@@ -1,5 +1,6 @@
 def mean_of_positive(nums):
     """Returns None if there are no positive numbers.
+    None is used because there might be only non positive numbers.
     Zero is excluded."""
     total = 0
     count = 0
@@ -15,3 +16,4 @@ print(mean_of_positive([1, 2, 3]))
 print(mean_of_positive([-1, -2]))
 print(mean_of_positive([]))
 print(mean_of_positive([0, 4]))
+print(mean_of_positive([-1]) + 10)
