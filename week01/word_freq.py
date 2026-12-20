@@ -1,3 +1,4 @@
+# Returns a dict with the count of each word. Not case sensitive
 def word_freq(text):
     text_lower = text.lower()
     res = {}
