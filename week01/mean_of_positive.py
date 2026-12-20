@@ -1,3 +1,4 @@
+
 def mean_of_positive(nums):
     """ Returns the mean of positive numbers """
     total = 0
@@ -9,7 +10,7 @@ def mean_of_positive(nums):
     if count == 0: 
         return 0 
     else:
-        return total / count
+        return total / count # original code raised here ZeroDivisionError
 
 print(mean_of_positive([1, 2, 3]))
 print(mean_of_positive([-1, -2]))
