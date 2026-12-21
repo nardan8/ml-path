@@ -7,7 +7,8 @@ print(add(2)) # returns [1,2] because default parameter created in the outer sco
 
 def add_fixed(x):
     """Returns list with given parameter value."""
-    items=[]
+    if items is None:
+        items=[]
     items.append(x)
     return items
 
