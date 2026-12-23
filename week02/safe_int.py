@@ -1,6 +1,6 @@
 def safe_int(text):
     """Returns an int. If the text can't be converted returns None instead of 0
-     because 0 is digit.""" 
+     because if safe_int("abc") returned 0, the caller could not tell that text is not digit.""" 
     try:
         res = int(text)
     except ValueError:
