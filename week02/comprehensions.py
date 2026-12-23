@@ -1,3 +1,8 @@
+"""1. Squares of the even numbers from 1 to 20.
+2. From a list of words, only words longer than 3 letters, in upper case.
+3. A dict {word: length}.
+"""
+
 #Squares of the even numbers from 1 to 20
 # num_squares = []
 # for i in range(1, 21):
