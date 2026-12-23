@@ -9,11 +9,17 @@ def sales_report():
     with open(path, "r", encoding="utf-8", newline="") as file:
         reader = csv.DictReader(file)
         total_revenue = 0
+        best_seller_revenue = 0
+        best_seller_name = ""
         for row in reader:
             revenue = int(row["quantity"]) * float(row["price"])  
             total_revenue += revenue
+            if best_seller_revenue < revenue:
+                best_seller_revenue = revenue
+                best_seller_name = row["name"]
             print(row["name"] + " = " + f"{revenue:.2f}")
         print("Total = " + f"{total_revenue:.2f}")
+        print("Best seller: " + best_seller_name + " = " + f"{best_seller_revenue:.2f}")
 
 sales_report()
 
