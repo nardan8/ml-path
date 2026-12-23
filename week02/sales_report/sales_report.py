@@ -5,14 +5,15 @@ folder = Path(__file__).parent
 path = folder / "sales.csv"
 
 def sales_report():
+    """Reads sales reports from file and prints them with total in the end."""
     with open(path, "r", encoding="utf-8", newline="") as file:
         reader = csv.DictReader(file)
         total_revenue = 0
         for row in reader:
             revenue = int(row["quantity"]) * float(row["price"])  
             total_revenue += revenue
-            print(row["name"] + " = " + str(revenue))
-        print("Total = " + str(total_revenue))
+            print(row["name"] + " = " + f"{revenue:.2f}")
+        print("Total = " + f"{total_revenue:.2f}")
 
 sales_report()
 
